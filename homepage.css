@@ -1,0 +1,69 @@
+* {
+	margin: 0;
+	padding: 0;
+}
+.container {
+	display: flex;
+	flex-flow: column nowrap;
+	justify-content: flex-start;
+	align-items: flex-start;
+	height: 30em;
+}
+.hotbar-container {
+	display: flex;
+	flex-flow: row nowrap;
+	justify-content: flex-start;
+	align-items: stretch;
+	height: 4em;
+	width: 100vw;
+	background-color: 1F1616;
+}
+.hotbar-container .icon {
+	padding: 1.5em;
+	color: B81F1F;
+	display: block;
+	text-decoration: none;
+}
+.hotbar-container .icon:hover {
+	background-color: B81F1F;
+	color: 1F1616;
+}
+
+div#searchbar{
+	margin-left: auto;
+}
+.header-container {
+	display: flex;
+	margin: 5vw;
+	flex-flow: row nowrap;
+	justify-content: space-around;
+	align-items: center;
+	width: 98vw;
+	height: 30em;
+	border-radius: 1em;
+	border-color: rgba(0, 0, 0, 0);
+	background-image: radial-gradient(farthest-corner at bottom left, #B81F1F, #1F1616) ;
+	align-self: center;
+	margin: 1em;
+}
+.header-elment {
+	margin: 3em;
+	padding: 1.5em;
+	color: B81F1F;
+	display: block;
+	text-decoration: none;
+	border-color: rgba(0, 0, 0, 0);
+}
+
+button {
+	border-radius: 2.5em;
+	height: 5em
+}
+button:active {
+	background-color: 35BA04;
+	border: 0.5em solid green;
+	color: white;
+}
+#Header {
+	font-size: 3em;
+	
