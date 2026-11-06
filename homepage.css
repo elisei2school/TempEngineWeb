@@ -7,7 +7,7 @@
 	flex-flow: column nowrap;
 	justify-content: flex-start;
 	align-items: flex-start;
-	height: 30em;
+	background-color: black;
 }
 .hotbar-container {
 	display: flex;
@@ -16,7 +16,7 @@
 	align-items: stretch;
 	height: 4em;
 	width: 100vw;
-	background-color: 1F1616;
+	background-color: 101010;
 }
 .hotbar-container .icon {
 	padding: 1.5em;
@@ -39,7 +39,7 @@ div#searchbar{
 	justify-content: space-around;
 	align-items: center;
 	width: 98vw;
-	height: 30em;
+	height: 20em;
 	border-radius: 1em;
 	border-color: rgba(0, 0, 0, 0);
 	background-image: radial-gradient(farthest-corner at bottom left, #B81F1F, #1F1616) ;
@@ -57,13 +57,29 @@ div#searchbar{
 
 button {
 	border-radius: 2.5em;
-	height: 5em
+	height: 5em;
+	border: 0.2em solid rgba(0, 0, 0, 0); 
+	background-color: 101010;
 }
 button:active {
 	background-color: 35BA04;
-	border: 0.5em solid green;
+	border: 0.2em solid green;
 	color: white;
 }
 #Header {
 	font-size: 3em;
-	
+}	
+p {
+	font-size: 0.5em;
+}
+.footer-container {
+	display: flex;
+	flex-flow: row nowrap;
+	align-items: center;
+	justify-content: space-around;
+}
+.footer-section {
+	display: flex;
+	flex-flow: column nowrap;
+	align-items: center;
+}
