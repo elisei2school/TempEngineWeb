@@ -1,3 +1,7 @@
+@keyframes HeaderDetails {
+	from { background-color: rgba(0, 0, 0, 0); color: rgba(0, 0, 0, 0)}
+	to { background-color: 101010; color: B81F1F}
+}
 * {
 	margin: 0;
 	padding: 0;
@@ -55,13 +59,16 @@ div#searchbar{
 	border-color: rgba(0, 0, 0, 0);
 }
 
-button {
+#download-button{
 	border-radius: 2.5em;
-	height: 5em;
 	border: 0.2em solid rgba(0, 0, 0, 0); 
 	background-color: 101010;
+	text-decoration: none;
+	display: inline;
+	animation-name: HeaderDetails;
+	animation-duration: 5s;
 }
-button:active {
+#download-button:active {
 	background-color: 35BA04;
 	border: 0.2em solid green;
 	color: white;
@@ -77,9 +84,17 @@ p {
 	flex-flow: row nowrap;
 	align-items: center;
 	justify-content: space-around;
+	height: 10em;
+	width: 100vw;
 }
 .footer-section {
 	display: flex;
 	flex-flow: column nowrap;
 	align-items: center;
+	height: 10em;
+	justify-content: center;
+}
+.footer-element {
+	text-decoration: none;
+	color: B81F1F;
 }
