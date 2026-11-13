@@ -1,6 +1,6 @@
 @keyframes HeaderDetails {
-	from { background-color: rgba(0, 0, 0, 0); color: rgba(0, 0, 0, 0)}
-	to { background-color: 101010; color: B81F1F}
+	from { opacity: 0; transform:translateY(3em); }
+	to { opacity: 1; transform: translateY(0); }
 }
 * {
 	margin: 0;
@@ -64,9 +64,18 @@ div#searchbar{
 	border: 0.2em solid rgba(0, 0, 0, 0); 
 	background-color: 101010;
 	text-decoration: none;
+	background-color: 101010;
+	color: B81F1F;
 	display: inline;
+}
+.header-details {
+	opacity: 0;
+	transition: opacity 1s;
+}
+.header-container:hover .header-details {
 	animation-name: HeaderDetails;
-	animation-duration: 5s;
+	animation-duration: 1s;
+	opacity: 1;
 }
 #download-button:active {
 	background-color: 35BA04;
