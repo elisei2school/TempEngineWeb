@@ -1,10 +1,18 @@
 @keyframes HeaderDetails {
-	from { opacity: 0; transform:translateY(3em); }
+	from { opacity: 0; transform:translateY(1.5em); }
 	to { opacity: 1; transform: translateY(0); }
 }
 * {
 	margin: 0;
 	padding: 0;
+}
+html {
+  scrollbar-width: thin;
+  scrollbar-color: transparent transparent; 
+}
+
+html.is-scrolling {
+  scrollbar-color: rgba(0, 0, 0, 0.4) transparent;
 }
 .container {
 	display: flex;
@@ -12,7 +20,12 @@
 	justify-content: flex-start;
 	align-items: flex-start;
 	background-color: black;
+	overflow-x: hidden;
+	overflow-y: auto;
+	scrollbar-width: none;
 }
+
+	
 .hotbar-container {
 	display: flex;
 	flex-flow: row nowrap;
