@@ -86,8 +86,6 @@ div#searchbar{
 	transition: opacity 1s;
 }
 .header-container:hover .header-details {
-	animation-name: HeaderDetails;
-	animation-duration: 1s;
 	opacity: 1;
 }
 #download-button:active {
