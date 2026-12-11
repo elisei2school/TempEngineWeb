@@ -32,10 +32,8 @@ headers.forEach((header) => {
 
 });
 
-window.addEventListener("scroll", () => {
-	document.documentElement.classList.add("is-scrolling");
-	clearTimeout(scrollTimeout);
-	scrollTimeout= setTimeout(() => {
-		document.documentElement.classList.remove("is-scrolling");
-	}, 800);
-}); 
+const scrollContainer = document.getElementById("scrollContainer");
+const thumb = document.getElementById("thumb");
+
+function updateThumb() {
+	const ´
