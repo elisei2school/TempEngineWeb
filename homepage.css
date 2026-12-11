@@ -20,7 +20,9 @@ html.is-scrolling {
 	overflow-y: auto;
 	scrollbar-width: none;
 }
-
+.blank-hotbar-container {
+	height: 4em;
+}
 	
 .hotbar-container {
 	display: flex;
